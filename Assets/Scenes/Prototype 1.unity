@@ -322,26 +322,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f57d6f7d3ed724cb1a88bc6cc61f894f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
-  speed: 15
+  speed: 5
   turnSpeed: 100
   MoveAction:
     m_Name: Move
     m_Type: 0
     m_ExpectedControlType: 
-    m_Id: b8cff94f-b823-4c69-832d-23ec5931fc67
+    m_Id: 18382acb-5c87-4fa3-8dcc-9c7803234481
     m_Processors: 
     m_Interactions: 
     m_SingletonActionBindings:
-    - m_Name: 
-      m_Id: 9c53acfc-d538-4cfb-afa7-53169dfef1d6
-      m_Path: 
-      m_Interactions: 
-      m_Processors: 
-      m_Groups: 
-      m_Action: Move
-      m_Flags: 0
     - m_Name: 2D Vector
-      m_Id: 29142443-b100-45b3-843f-23dd2b623d6f
+      m_Id: fe87a83b-db8c-44b2-8bd8-69c1023e252e
       m_Path: 2DVector
       m_Interactions: 
       m_Processors: 
@@ -349,7 +341,7 @@ MonoBehaviour:
       m_Action: Move
       m_Flags: 4
     - m_Name: up
-      m_Id: 95f78907-1369-43b8-8862-a01f0d836425
+      m_Id: 9e84a6ef-97a6-4d0f-a3aa-f98614e65905
       m_Path: <Keyboard>/w
       m_Interactions: 
       m_Processors: 
@@ -357,7 +349,7 @@ MonoBehaviour:
       m_Action: Move
       m_Flags: 8
     - m_Name: down
-      m_Id: 762c9619-93c6-4f71-b227-968f88a805aa
+      m_Id: f4d47131-b994-498c-9484-e875e99df1b1
       m_Path: <Keyboard>/s
       m_Interactions: 
       m_Processors: 
@@ -365,7 +357,7 @@ MonoBehaviour:
       m_Action: Move
       m_Flags: 8
     - m_Name: left
-      m_Id: 1eabbe24-3d0a-45ab-aaae-aee82af3f940
+      m_Id: ad4056d4-d13f-4391-bad7-aba04ac92c5b
       m_Path: <Keyboard>/a
       m_Interactions: 
       m_Processors: 
@@ -373,7 +365,7 @@ MonoBehaviour:
       m_Action: Move
       m_Flags: 8
     - m_Name: right
-      m_Id: 45cd576d-e150-4c0d-a6d8-6689b367a700
+      m_Id: 644f7853-8d88-440f-b61d-a6f03a99a8ef
       m_Path: <Keyboard>/d
       m_Interactions: 
       m_Processors: 
